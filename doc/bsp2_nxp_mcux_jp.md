@@ -37,12 +37,12 @@
 
 # 1. 概要
 本書はμT-Kernel 3.0 BSP2の使用法について説明します。  
-μT-Kenrel 3.0 BSP2は、マイコン・メーカなどから提供されるマイコンの開発環境、ツールを使用し、また同様に提供されるファームウェアなどを活用してリアルタイムOS μT-Kernel 3.0を使用するためのBSP(Board Support Package)です。  
+μT-Kernel 3.0 BSP2は、マイコン・メーカなどから提供されるマイコンの開発環境、ツールを使用し、また同様に提供されるファームウェアなどを活用してリアルタイムOS μT-Kernel 3.0を使用するためのBSP(Board Support Package)です。  
 
 本書ではNXPのマイコンを搭載したマイコンボードのμT-Kernel 3.0 BSP2について説明します。
 
 ## 1.1. 対象マイコンボード
-μT-Kenrel 3.0 BSP2は以下のNXPのマイコンボードに対応しています。
+μT-Kernel 3.0 BSP2は以下のNXPのマイコンボードに対応しています。
 
 | マイコンボード      | マイコン                      | CPUコア          | 備考                    |
 | ------------ | ------------------------- | -------------- | --------------------- |
@@ -51,7 +51,7 @@
 
 ## 1.2. 開発環境
 開発環境は、NXPの統合開発環境MCUXpresso IDEを使用します。
-また、ファームウェアはとMCUXpresso SDKを使用します。  
+また、ファームウェアはMCUXpresso SDKを使用します。  
 本書では以下のバージョンで動作を確認しています。  
 
 `MCUXpresso IDE v11.9.0 [2024-01-05]`  
@@ -145,7 +145,7 @@ C言語の標準ヘッダファイルの使用が可能です。また、μT-Ker
 ```
 
 FPUを使用するタスクは、タスク属性にTA_FPUを指定する必要があります。ただし、本マイコンの開発環境では、プログラムの一部に対してFPUの使用・不使用を指定することはできません。よってFPUを使用する場合は、すべてのタスクの属性にTA_FPUを指定することを推奨します。  
-なお、コンフィギュレーションファイル(config/config.h)の以下を1に設定することにより、タスク属性の値いに関係なしにすべてのタスクをFPU対応とすることができます。  
+なお、コンフィギュレーションファイル(config/config.h)の以下を1に設定することにより、タスク属性の値に関係なしにすべてのタスクをFPU対応とすることができます。  
 
 ```C
 #define	ALWAYS_FPU_ATR		(1)	/* Always set the TA_FPU attribute on all tasks */
@@ -197,7 +197,7 @@ A/DCデバイスドライバから使用するA/Dコンバータの設定をMCUX
 `Clocks Configuration`で使用するA/Dコンバータのクロック（ADC0CLKまたはADC1CLK）を有効にします。  
 
 (2) LPADCドライバの設定  
-`Peripheral Configuration`で、`Periphetal drivers` から `LPADC`を選択し、各項目を設定します。  
+`Peripheral Configuration`で、`Peripheral drivers` から `LPADC`を選択し、各項目を設定します。  
 `General Configuration`はA/Dコンバータの設定を行います。  
 
 | 項目              | 設定        |
@@ -337,7 +337,7 @@ I2Cデバイスドライバから使用するLPI2Cの設定をMCUXpresso IDEで�
 `Clocks Configuration`で使用するLP_FLECCOMMのクロック（FLEXCOMM*CLK）を有効にします。  
 
 (2) LPI2Cドライバの設定  
-`Peripheral Configuration`で、`Periphetal drivers` から `LP_FLEXCOMM LPI2C`を選択し、各項目を設定します。  
+`Peripheral Configuration`で、`Peripheral drivers` から `LP_FLEXCOMM LPI2C`を選択し、各項目を設定します。  
 
 | 項目                             | 設定                                                         |
 | ------------------------------ | ---------------------------------------------------------- |
@@ -421,7 +421,7 @@ ER hal_lpi2c_write_reg(    // SCI_I2Cの場合はhal_sci_i2c_write_reg
 ```
 
 # 4. プログラムの作成手順
-MCUXpresso IDEでプログラムのプロジェクトを作成し、μT-Kenrel 3.0 BSP2を組み込んでビルド、実行までの手順を説明します。  
+MCUXpresso IDEでプログラムのプロジェクトを作成し、μT-Kernel 3.0 BSP2を組み込んでビルド、実行までの手順を説明します。  
 MCUXpresso IDEには対象とするマイコンボードのMCUXpresso SDKがインストールされていることが前提です。  
 
 ## 4.1. MCUXpresso IDEによるプロジェクト作成と設定
@@ -447,7 +447,7 @@ MCUXpresso IDEには対象とするマイコンボードのMCUXpresso SDKがイ�
 ## 4.2. μT-Kernel 3.0 BSP2の組込み
 ### 4.2.1. ソースコードの組込み
 作成したプロジェクトにμT-Kernel 3.0 BSP2のソースコードを組込みます。  
-以下のGitHubのリポジトリからμT-Kernel 3.0 BSP2から入手し、プロジェクトのディレクトリの中にμT-Kernel 3.0 BSP2のソースコードのディレクトリ`mtk3_bsp2`を置きます。
+以下のGitHubのリポジトリからμT-Kernel 3.0 BSP2を入手し、プロジェクトのディレクトリの中にμT-Kernel 3.0 BSP2のソースコードのディレクトリ`mtk3_bsp2`を置きます。
 
 `https://github.com/tron-forum/mtk3_bsp2.git`  
 
@@ -461,11 +461,11 @@ gitのコマンドを使用する場合は、プロジェクトのディレク�
 `Exclude resource from build`にチェックが入っている場合は外してください。  
 
 ### 4.2.2. ビルド設定の追加
-プロジェクトのプロパティに、μT-Kernel 3.0 BSP2のスースコードをビルドするための設定を追加します。  
+プロジェクトのプロパティに、μT-Kernel 3.0 BSP2のソースコードをビルドするための設定を追加します。  
 [C/C++ Build]→[Settiongs]→[Tool Settiongs]で以下を設定します。
 
 (1) [MCUs C Compiler]→[Preprocessor]  
-[Define symbles]に対象マイコンボードのターゲット名を設定します。
+[Define symbols]に対象マイコンボードのターゲット名を設定します。
 
 | マイコンボード      | ターゲット名                  |
 | ------------ | ----------------------- |
@@ -498,7 +498,7 @@ gitのコマンドを使用する場合は、プロジェクトのディレク�
 ### 4.2.3. OS起動処理の呼び出し
 生成されたプロジェクトは、ハードウェアの初期化処理などのあと、main関数を実行します。  
 main関数からμT-Kernel 3.0の起動処理関数`knl_start_mtkernel`を実行するようにコードを追加します。  
-main関数は以下のファイルの記述されています。
+main関数は以下のファイルに記述されています。
 
 `<プロジェクトのディレクトリ>/source/<プロジェクト名>.c`
 

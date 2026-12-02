@@ -7,7 +7,7 @@ By using μT-Kernel 3.0 BSP2, you can use the real-time OS μT-Kernel 3.0 on the
 μT-Kernel 3.0 BSP2を使用することにより、マイコンメーカが提供する開発環境やファームウェアの上で、リアルタイムOS μT-Kernel 3.0を使用することができます。  
 
 ## ドキュメント Documents
-- [BSP2ユーザーズマニュアル STM32Cude編](doc/bsp2_stm32_cube_jp.md)
+- [BSP2ユーザーズマニュアル STM32Cube編](doc/bsp2_stm32_cube_jp.md)
 - [BSP2ユーザーズマニュアル RA FSP編](doc/bsp2_ra_fsp_jp.md)
 - [BSP2ユーザーズマニュアル NXP MCUXpresso編](doc/bsp2_nxp_mcux_jp.md)
 - [BSP2ユーザーズマニュアル ModusToolbox編](doc/bsp2_xmc_mtb_jp.md)
@@ -47,4 +47,4 @@ See below for T-License 2.2.  T-License2.2の内容は以下をご覧くださ�
 [T-License 2.2 プログラムおよび著作物のライセンス契約](https://www.tron.org/download/index.php?route=information/information&information_id=79)
 
 For inquiries, please visit the following website [TRON Forum  (https://www.tron.org)](https://www.tron.org)  
-お問い合わせは次ののWebサイトへ [トロンフォーラム  (https://www.tron.org)](https://www.tron.org)
+お問い合わせは次のWebサイトへ [トロンフォーラム  (https://www.tron.org)](https://www.tron.org)
