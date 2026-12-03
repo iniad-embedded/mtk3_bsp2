@@ -35,6 +35,7 @@ By using μT-Kernel 3.0 BSP2, you can use the real-time OS μT-Kernel 3.0 on the
 | Arduino UNO R4| RA4M1       | e2studio      |Arduino            |
 | RA4M1 Clicker | RA4M1       | e2studio      |MikroElektronika   |
 | FRDM-MCXN947  | MCX N947    | MCUXpresso IDE|NXP                |
+| FRDM-MCXC444  | MCX C444    | MCUXpresso IDE|NXP                |
 | LPC55S69-EVK  | LPC55S69    | MCUXpresso IDE|NXP                |
 | EVK-XMC7200   | XMC7200     | ModusToolbox  |Infineon Technologies AG    |
 

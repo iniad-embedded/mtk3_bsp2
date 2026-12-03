@@ -19,6 +19,11 @@
 #ifndef _MTKBSP_SYSDEPEND_SYSTIMER_
 #define _MTKBSP_SYSDEPEND_SYSTIMER_
 
+#if MTKBSP_CPU_CORE_ARMV6M
+#include <sysdepend/nxp_mcux/cpu/core/armv6m/sys_timer.h>
+
+#elif MTKBSP_CPU_CORE_ARMV8M
 #include <sysdepend/nxp_mcux/cpu/core/armv8m/sys_timer.h>
+#endif
 
 #endif /* _MTKBSP_SYSDEPEND_SYSTIMER_ */

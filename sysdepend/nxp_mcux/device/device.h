@@ -24,8 +24,16 @@
 #include <sysdepend/nxp_mcux/device/hal_adc/hal_adc.h>
 #endif
 
+#if DEVCNF_USE_HAL_ADC16
+#include <sysdepend/nxp_mcux/device/hal_adc16/hal_adc16.h>
+#endif
+
 #if DEVCNF_USE_HAL_LPI2C
 #include <sysdepend/nxp_mcux/device/hal_lpi2c/hal_lpi2c.h>
+#endif
+
+#if DEVCNF_USE_HAL_I2C
+#include <sysdepend/nxp_mcux/device/hal_i2c/hal_i2c.h>
 #endif
 
 #endif	/* _DEV_HAL_DEVICE_H_ */

@@ -19,6 +19,11 @@
 #ifndef _MTKBSP_SYSDEPEND_CPUSTATUS_
 #define _MTKBSP_SYSDEPEND_CPUSTATUS_
 
+#if MTKBSP_CPU_CORE_ARMV6M
+#include <sysdepend/nxp_mcux/cpu/core/armv6m/cpu_status.h>
+
+#elif MTKBSP_CPU_CORE_ARMV8M
 #include <sysdepend/nxp_mcux/cpu/core/armv8m/cpu_status.h>
+#endif
 
 #endif /* _MTKBSP_SYSDEPEND_CPUSTATUS_ */
