@@ -570,11 +570,11 @@ MCUXpresso IDEには対象とするマイコンボードのMCUXpresso SDKがイ�
 作成したプロジェクトにμT-Kernel 3.0 BSP2のソースコードを組込みます。  
 以下のGitHubのリポジトリからμT-Kernel 3.0 BSP2から入手し、プロジェクトのディレクトリの中にμT-Kernel 3.0 BSP2のソースコードのディレクトリ`mtk3_bsp2`を置きます。
 
-`https://github.com/tron-forum/mtk3_bsp2.git`  
+`https://github.com/iniad-embedded/mtk3_bsp2.git` (ブランチ: `ie`)  
 
 gitのコマンドを使用する場合は、プロジェクトのディレクトリをカレントディレクトリとし、以下のコマンドを実行します。  
 
-`git clone --recursive  https://github.com/tron-forum/mtk3_bsp2.git`  
+`git clone --recursive -b ie https://github.com/iniad-embedded/mtk3_bsp2.git`  
 
 μT-Kernel 3.0 BSP2はμT-Kernel 3.0のリポジトリをgitのサブモジュールとして内包していますので、全ソースコードを取得するには--recursiveが必要となります。  
 
