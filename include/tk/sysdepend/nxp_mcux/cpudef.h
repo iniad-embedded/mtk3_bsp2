@@ -20,6 +20,11 @@
 #ifndef _MTKBSP_TK_CPUDEF_DEPEND_H_
 #define _MTKBSP_TK_CPUDEF_DEPEND_H_
 
+#if MTKBSP_CPU_CORE_ARMV6M
+#include <tk/sysdepend/nxp_mcux/cpu/core/armv6m/cpudef.h>
+
+#elif MTKBSP_CPU_CORE_ARMV8M
 #include <tk/sysdepend/nxp_mcux/cpu/core/armv8m/cpudef.h>
+#endif
 
 #endif /* _MTKBSP_TK_CPUDEF_DEPEND_H_ */

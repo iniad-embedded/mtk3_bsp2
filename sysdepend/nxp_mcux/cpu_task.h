@@ -19,6 +19,11 @@
 #ifndef _MTKBSP_SYSDEPEND_CPUTASK_
 #define _MTKBSP_SYSDEPEND_CPUTASK_
 
+#if MTKBSP_CPU_CORE_ARMV6M
+#include <sysdepend/nxp_mcux/cpu/core/armv6m/cpu_task.h>
+
+#elif MTKBSP_CPU_CORE_ARMV8M
 #include <sysdepend/nxp_mcux/cpu/core/armv8m/cpu_task.h>
+#endif
 
 #endif /* _MTKBSP_SYSDEPEND_CPUTASK_ */

@@ -526,11 +526,11 @@ STM32N657では、プロジェクト内にFSBLとアプリケーションの二�
 
 以下のGitHubのリポジトリからμT-Kernel 3.0 BSP2から入手します。
 
-`https://github.com/tron-forum/mtk3_bsp2.git`  
+`https://github.com/iniad-embedded/mtk3_bsp2.git` (ブランチ: `ie`)  
 
 gitのコマンドを使用する場合は、組み込む対象プロジェクトのディレクトリをカレントディレクトリとし、以下のコマンドを実行します。  
 
-`git clone --recursive  https://github.com/tron-forum/mtk3_bsp2.git`  
+`git clone --recursive -b ie https://github.com/iniad-embedded/mtk3_bsp2.git`  
 
 μT-Kernel 3.0 BSP2はμT-Kernel 3.0のリポジトリをgitのサブモジュールとして内包していますので、全ソースコードを取得するには--recursiveが必須となります。  
 

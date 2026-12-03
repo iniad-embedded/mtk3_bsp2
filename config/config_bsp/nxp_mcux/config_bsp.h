@@ -44,6 +44,8 @@
  *	1: Use   0: Do not use
  */
 #define DEVCNF_USE_HAL_LPI2C		0	// I2C communication device (Use LP_FLEXCOMM )
-#define DEVCNF_USE_HAL_ADC		0	// A/D conversion device
+#define DEVCNF_USE_HAL_I2C		0	// I2C communication device (Use I2C)
+#define DEVCNF_USE_HAL_ADC		0	// A/D conversion device (Use LPADC)
+#define DEVCNF_USE_HAL_ADC16		0	// A/D conversion device (Use ADC16)
 
 #endif	/* _MTKBSP_BSP_CONFIG_DEVENV_H_ */

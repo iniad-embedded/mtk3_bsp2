@@ -47,8 +47,18 @@ EXPORT ER knl_start_device( void )
 	if(err < E_OK) return err;
 #endif
 
+#if DEVCNF_USE_HAL_I2C
+	err = dev_init_hal_i2c( 0, I2C0);
+	if(err < E_OK) return err;
+#endif
+
 #if DEVCNF_USE_HAL_ADC
 	err = dev_init_hal_adc( 0, ADC0);
+	if(err < E_OK) return err;
+#endif
+
+#if DEVCNF_USE_HAL_ADC16
+	err = dev_init_hal_adc16( 0, ADC0);
 #endif
 
 	return err;

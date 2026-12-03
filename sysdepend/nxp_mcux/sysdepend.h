@@ -19,6 +19,11 @@
 #ifndef _MTKBSP_SYSDEPEND_SYSDEPEND_
 #define _MTKBSP_SYSDEPEND_SYSDEPEND_
 
+#if MTKBSP_CPU_CORE_ARMV6M
+#include <sysdepend/nxp_mcux/cpu/core/armv6m/sysdepend.h>
+
+#elif MTKBSP_CPU_CORE_ARMV8M
 #include <sysdepend/nxp_mcux/cpu/core/armv8m/sysdepend.h>
+#endif
 
 #endif /* _MTKBSP_SYSDEPEND_SYSDEPEND_ */

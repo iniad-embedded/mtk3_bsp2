@@ -20,7 +20,12 @@
 #ifndef _MTKBSP_TK_SYSLIB_DEPEND_H_
 #define _MTKBSP_TK_SYSLIB_DEPEND_H_
 
+#if MTKBSP_CPU_CORE_ARMV6M
+#include <tk/sysdepend/nxp_mcux/cpu/core/armv6m/syslib.h>
+
+#elif MTKBSP_CPU_CORE_ARMV8M
 #include <tk/sysdepend/nxp_mcux/cpu/core/armv8m/syslib.h>
+#endif
 
 /* ------------------------------------------------------------------------ */
 /*
